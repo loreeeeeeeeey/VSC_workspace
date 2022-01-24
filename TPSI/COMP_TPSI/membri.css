@@ -1,0 +1,59 @@
+	BODY{
+			background: rgb(142,215,253);
+			font-family: Tahoma, Helvetica;
+			margin-left: 6%;
+			margin-right: 6%;
+	}
+	P{
+			color: rgb(27, 34, 131);
+			font-size: 1.2em;
+			margin-top: 5%;
+			text-align: left;
+	}
+	IMG{
+			float: right;
+	}
+	.TIT_PRINC{
+			color: rgb(6,12,101);
+            		font-size: 2.8em;
+			font-family: 'Verdana';
+			font-weight: bold;
+            		text-align: center;
+        }
+        .TIT_PARAG{
+            		padding-top: 1.4em;
+            		color: rgb(6,12,101);
+            		font-size: 2.5em;
+			font-family: 'Verdana';
+			font-weight: bold;
+            		text-align: left
+        }
+	.intro_elenco{
+            		color: rgb(27, 34, 131);
+			font-size: 1.3em;
+            		font-weight: bold;
+			margin-top: 1%;
+			text-align: left;
+        }
+	.intro_selenco{
+			color: rgb(27, 34, 131);
+			font-size: 1.15em;
+            		font-weight: bold;
+			margin-top: 0.75%;
+			text-align: left;
+	}
+        ul.categoria{
+		        color: rgb(27, 34, 131);
+			font-size: 1.2em;
+        		font-weight: bold;
+			margin-top: 0.5%;
+			text-align: left;
+        }
+        ul.nomi{
+            		color: rgb(27, 34, 131);
+			font-size: 1.0em;
+        	    	font-weight: normal;
+			margin-top: 0.5%;
+			margin-left: 1%;
+			text-align: left;
+        }

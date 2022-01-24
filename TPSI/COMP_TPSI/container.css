@@ -1,0 +1,27 @@
+		.container{
+		margin: 30px 30px 30px 30px;
+		}
+		.navbar{
+			border: solid 0px rgb(0,200,0);
+			margin: 12px 5px 5px 5px;
+			text-align: center;
+			font-family: 'Verdana';
+			font-size: 0.9em;
+		}
+		.navbar A:LINK{
+			
+			margin: 5px  5px 5px 5px;
+			color: rgb(6,12,101);
+			font-weight: Bold;
+			border-bottom: solid 5px rgb(50, 155, 56);
+		}
+		.navbar A:HOVER{
+			padding: 5px 5px 5px 5px;
+			color: rgb(27, 34, 131);
+			border-bottom: solid 5px rgb(27, 34, 131);
+		}
+		.navbar A:VISITED{
+			padding: 5px 15px 5px 15px;
+			color: rgb(22, 25, 219);
+			border-bottom: solid 5px rgb(22, 25, 219);
+		}

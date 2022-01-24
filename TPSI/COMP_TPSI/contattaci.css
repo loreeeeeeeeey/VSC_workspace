@@ -1,0 +1,54 @@
+        BODY{
+		background: rgb(142,215,253);
+		font-family: Tahoma, Helvetica;
+		margin-left: 6%;
+		margin-right: 6%;
+	}
+	P{
+		color: rgb(27, 34, 131);
+		font-size: 1.2em;
+		margin-top: 5%;
+		text-align: left;
+	}
+	IMG{
+			float: right;
+	}
+	.TIT_PRINC{
+			color: rgb(6,12,101);
+         		font-size: 2.8em;
+			font-family: 'Verdana';
+			font-weight: bold;
+        		text-align: center;
+        }
+        .TIT_PARAG{
+			color: rgb(27, 34, 131);
+        		padding-top: 1.4em;
+        		font-size: 2.5em;
+			font-family: 'Verdana';
+			font-weight: bold;
+         		text-align: left
+        }
+	ul.metod{
+			color: rgb(27, 34, 131);
+			font-size: 1.5em;
+        		font-weight: bold;
+			margin-top: 0.5%;
+			text-align: left;
+			list-style-type: square;
+        }
+	ul.sing{
+			color: rgb(27, 34, 131);
+			font-size: 0.9em;
+            		font-weight: normal;
+			margin-top: 0.5%;
+			text-align: left;
+			list-style-type: square;
+        }
+	ul.orari{
+			color: rgb(27, 34, 131);
+			font-size: 0.9em;
+            		font-weight: normal;
+			margin-top: 0.5%;
+			text-align: left;
+			list-style-type: none;
+	}
