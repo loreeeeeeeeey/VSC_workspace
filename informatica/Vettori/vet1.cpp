@@ -1,5 +1,5 @@
 /* Vettori *SPIEGAZIONE*
-	è un' insieme di celle contigue(consecutive) nella memoria in teoria ed ogni cella ha un'indice specifico
+	ï¿½ un' insieme di celle contigue(consecutive) nella memoria in teoria ed ogni cella ha un'indice specifico
 	
 		sintassi:
 		tipo nome [n.celle]  numerate da 0 a n.celle -1

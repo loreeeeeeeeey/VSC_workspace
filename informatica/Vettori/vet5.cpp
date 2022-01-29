@@ -62,7 +62,7 @@ int main(){
 	media/=DIM;
 	printf("\n\n");
 	printf("Media: %.3f", media);
-	
+	printf("\n\n");
 	
 	// richiesto un valore da tastiera, visualizzare solo quei valori del vettore che
     // sono >= del valore inserito.
@@ -70,7 +70,7 @@ int main(){
 	printf("inserire un valore: ");
     scanf("%d",&ntast);
 	fflush(stdin);
-	printf("\n\n");
+	printf("\nValori del vettore maggiori del valore inserito\n");
 	for (i=0; i<DIM; i++){
 		if( vet[i] >= ntast)
 			printf("%d ",vet[i]);
