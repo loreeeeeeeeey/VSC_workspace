@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Calcolatrice</title>
+        <style class="text/css">
+            body{
+                font-family:Helvetica;
+            }
+            button{
+                background-color:rebeccapurple;
+                color:white;
+            }
+        </style>
+    </head>
+    <body>
+        <script>
+            // dichiarazione variabili
+            var X;  // primo num
+            var Y;  // secondo num
+            var Z;  // risultato
+        </script>
+        <form action="/action_page.php">
+            <label for="X">Primo numero:</label>
+            <input type="number" id="X" name="X"><br><br>
+            <label for="Y">Secondo numero:</label>
+            <input type="number" id="Y" name="Y"><br><br>
+            <input type="submit" value="Submit">
+        </form>
+        <script>
+            // prende i valori contenuti nell' ID "X"
+            document.getElementById("X").innerHTML =
+            // conversione variabili in interi, altrimenti le tratta come stringhe
+            parseInt(X);
+            
+            document.getElementById("Y").innerHTML =
+            parseInt(Y);
+        </script>
+        <button type="button" onclick="alert('Risultato ')">CLICCAMi</button>
+    </body>
+</html>
