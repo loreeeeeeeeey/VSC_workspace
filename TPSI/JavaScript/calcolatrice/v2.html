@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Calcolatrice</title>
+        <meta charset="UTF-8">
+        <style class="text/css">
+            body{
+                font-family:Helvetica;
+            }
+            h1{
+                color: blueviolet;
+                font-style: italic;
+                text-align: center;
+            }
+            h2{
+                text-align: center;
+                color:crimson;
+            }
+            button{
+                background-color:rebeccapurple;
+                color:white;
+            }
+            .tasti{
+                background-color:rebeccapurple;
+                color:white;
+                margin-left: 20px;
+                block-size: 35px;
+                padding-left: 35px;
+            }
+            .uguale{
+                background-color:rgb(133, 14, 14);
+                color:white;
+                margin-left: 20px;
+                block-size: 35px;
+                padding-left: 257px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>CALCOLATRICE v2</h1>
+        <script>
+            // dichiarazione variabili
+            var X;  // primo num
+            var Y;  // secondo num
+            var Z;  // risultato
+        </script>
+        <form action="/action_page.php">
+            <!--non necessario LABEL, appare VALUE-->
+            <input type="button" id="1" value="1" class="tasti">
+            <input type="button" id="2" value="2" class="tasti">
+            <input type="button" id="3" value="3" class="tasti">
+            <input type="button" id="*" value="*" class="tasti">
+            <input type="button" id="/" value="/" class="tasti"><br><br>
+            <input type="button" id="4" value="4" class="tasti">
+            <input type="button" id="5" value="5" class="tasti">
+            <input type="button" id="6" value="6" class="tasti">
+            <input type="button" id="-" value="-" class="tasti"><br><br>
+            <input type="button" id="7" value="7" class="tasti">
+            <input type="button" id="8" value="8" class="tasti">
+            <input type="button" id="9" value="9" class="tasti">
+            <input type="button" id="+" value="+" class="tasti"><br><br>
+            <input type="submit" id="=" value="=" class="uguale">
+        </form>
+        <h2>non so come ricevere i valori e calcolare il risultato serio dai</h2>
+        <script>
+            // prende i valori contenuti nell' ID "X"
+            document.getElementById("X").innerHTML =
+            // conversione variabili in interi, altrimenti le tratta come stringhe
+            parseInt(X);
+            
+            document.getElementById("Y").innerHTML =
+            parseInt(Y);
+            document.write(X);
+            document.write(Y);
+        </script>
+        <button type="button" onclick="alert('Risultato ')">CLICCAMi</button>
+    </body>
+</html>
