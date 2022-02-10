@@ -1,0 +1,161 @@
+<!--sito2
+-->
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Calcolatrice</title>
+        <meta charset="UTF-8">
+        <style class="text/css">
+            body{
+                font-family:Helvetica;
+				background-color: rgb(231, 201, 255);
+				text-align:center;
+            }
+            h1{
+                color: blueviolet;
+                font-style: italic;
+                text-align: center;
+				padding-top: 1.3em;
+				padding-bottom: 2.5em;
+            }
+            h2{
+                text-align: center;
+                color:crimson;
+				padding-top: 1.2em;
+				padding-bottom: 1.2em;
+            }
+            button{
+                background-color:rebeccapurple;
+                color:white;
+            }
+            .tasti{
+                background-color:rebeccapurple;
+                color:white;
+                margin-left: 20px;
+                block-size: 35px;
+                padding-left: 35px;
+            }
+            .uguale{
+                background-color:rgb(133, 14, 14);
+                color:white;
+                margin-left: 20px;
+                block-size: 35px;
+                padding-left: 117px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>CALCOLATRICE v2</h1>
+        <script>
+            // dichiarazione variabili
+            
+			var uno;
+			var due;
+			var tre;
+			var per;
+			var quattro;
+			var cinque;
+			var sei;
+			var meno;
+			var sette;
+			var otto;
+			var nove;
+			var piu;
+			var zero;
+			var diviso;
+			var uguale;
+        </script>
+        <form action="/action_page.php">
+            <!--non necessario LABEL, appare VALUE-->
+            <input type="button" id="_1" value="1" class="tasti">
+            <input type="button" id="_2" value="2" class="tasti">
+            <input type="button" id="_3" value="3" class="tasti">
+            <input type="button" id="_per" value="*" class="tasti"><br><br>
+            <input type="button" id="_4" value="4" class="tasti">
+            <input type="button" id="_5" value="5" class="tasti">
+            <input type="button" id="_6" value="6" class="tasti">
+            <input type="button" id="_meno" value="-" class="tasti"><br><br>
+            <input type="button" id="_7" value="7" class="tasti">
+            <input type="button" id="_8" value="8" class="tasti">
+            <input type="button" id="_9" value="9" class="tasti">
+            <input type="button" id="_piu" value="+" class="tasti"><br><br>
+			<input type="button" id="_0" value="0" class="tasti">
+            <input type="button" id="_div" value="/" class="tasti">
+			<input type="submit" id="_ugua" value="=" class="uguale">
+        </form>
+        <h2>non so come ricevere i valori e calcolare il risultato serio dai</h2>
+        <script>
+            uno = document.querySelector("#_1");
+			uno.addEventListener("click",function(){
+				console.log("uno");
+			});
+			
+			due = document.querySelector("#_2");
+			due.addEventListener("click",function(){
+				console.log("due");
+			});
+			
+			tre = document.querySelector("#_3");
+			tre.addEventListener("click",function(){
+				console.log("tre");
+			});
+			
+			per = document.querySelector("#_per");
+			per.addEventListener("click",function(){
+				console.log("per");
+			});
+			
+			
+			quattro = document.querySelector("#_4");
+			quattro.addEventListener("click",function(){
+				console.log("quattro");
+			});
+			
+			cinque = document.querySelector("#_5");
+			cinque.addEventListener("click",function(){
+				console.log("cinque");
+			});
+			
+			sei = document.querySelector("#_6");
+			sei.addEventListener("click",function(){
+				console.log("sei");
+			});
+			
+			meno = document.querySelector("#_meno");
+			meno.addEventListener("click",function(){
+				console.log("meno");
+			});
+			
+			uguale = document.querySelector("#_ugua");
+			uguale.addEventListener("click",function(){
+				console.log("uguale");
+				alert("risultato :" + uno);
+			});
+			
+			
+			
+			due = document.querySelector("#_2");
+			due.addEventListener("click",function(){
+				console.log("due");
+			});
+			
+			
+			
+			
+			
+			
+			
+			// prende i valori contenuti nell' ID "X"
+            document.getElementById("X").innerHTML =
+            // conversione variabili in interi, altrimenti le tratta come stringhe
+            parseInt(X);
+            
+            document.getElementById("Y").innerHTML =
+            parseInt(Y);
+            document.write(X);
+            document.write(Y);
+        </script>
+        <button type="button" onclick="alert('Risultato ')">CLICCAMi</button>
+    </body>
+</html>
