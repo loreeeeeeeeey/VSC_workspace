@@ -1,57 +1,47 @@
+<!DOCTYPE html>
+
 <!--
 MyColorPicker
-
-
-
 	1.	3 celle cambiando background (R G B) 
 	2.	ognuna con i relativi due bottoni (incremento e decremento)
 	3.	col span (w3 school) alta 3 colonne, cambia background con rgb variabili
-
-
 -->
 <html>
 	<head>
 		<title>ColorPicker</title>
 		<style type ="text/css">
-		.red{
-		}
-		.green{
-		}
-		.blue{
-		}
 		.containerRGB{
 			border: solid 2px rgb(0,0,0);
 			background: rgb(145,65,132);
+			text-align: center;
 			margin: 5% 5% 5% 5%;
+		}
+		#pBot{
+			text-shadow: 20px;
+			color: rgb(108, 121, 233);
 		}
 		
 		</style>
 	</head>
 	<body>
-		<table border ="1">
+		<h1>pick your color</h1>
+		<table border="1px">
 			<tr>
 				<td>RED</td>
 				<td>GREEN</td>
 				<td>BLUE</td>
 			</tr>
 				<td>
-					<form>
 						<input type="button" value="+" id="red+">
 						<input type="button" value="-" id="red-">
-					</form>
-					
 				</td>
 				<td>
-					<form>
 						<input type="button" value="+" id="green+">
 						<input type="button" value="-" id="green-">
-					</form>
 				</td>
 				<td>
-					<form>
 						<input type="button" value="+" id="blue+">
 						<input type="button" value="-" id="blue-">
-					</form>
 				</td>
 				
 	
@@ -71,24 +61,52 @@ MyColorPicker
 
 
 		<script>
-			var red;
-			var green;
-			var blue;
 			
-			red = documentgetElementById();
+			// dichiarazione variabili
+			var Rinc;
+			var Rdec;
+			var Ginc;
+			var Gdec;
+			var Binc;
+			var Bdec;
+
+			// inizializzazione variabili, collegandole ad ID
+			Rinc = document.getElementById("red+");
+			Rdec = document.getElementById("red-");
+			
+			// definizione funzioni
+			function redINC(){
+				
+				document.getElementById("pBot").innerHTML += 'rINC ';
+				document.getElementById("red+").style.color = "blue";
+			}
+			function redDEC(){
+				document.getElementById("pBot").innerHTML += 'rDEC ';
+				document.getElementById("red-").style.background = "blue";
+
+			}
+			
+			// aggiungendo i relativi EVENT LISTENER ai tasti
+			Rinc.addEventListener("click", redINC);
+			Rdec.addEventListener("click", redDEC);
+
 			
 			
-			
-			
-			
-			
-			
-			
-			
-			
+			/*
+			potrebbe tornare utile per modificare classi CSS con javascript
+			idea di fare incremento o decremento alla quantita di R G B
+				sia al posto di RED GREEN BLUE
+				sia al posto del risultante
+				utilizzando i bottoni( +, - )
+					aggiungendo alla funzioni quanto appena detto
+			https://www.w3schools.com/js/js_htmldom_css.asp
+			*/
 			
 			
 			
 		</script>
+		<p id="pBot">
+			<b><i>Lorenzo Mortara</i> è davvero il mio salvatore</b>
+		</p>
 	</body>
 </html>
