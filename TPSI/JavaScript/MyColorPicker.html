@@ -77,6 +77,25 @@ MyColorPicker
 						</div>
 					</td>
 				</tr>
+				<tr>
+					<td colspan="3">
+						<input type="text" id="INrgb" value="rgb( 255, 255, 255 )">
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<input type="number" id="INR" value="255">
+						<label for="INR">RED</label>
+					</td>
+					<td>
+						<input type="number" id="ING" value="255">
+						<label for="ING">GREEN</label>
+					</td>
+					<td>
+						<input type="number" id="INB" value="255">
+						<label for="INB">BLUE</label>
+					</td>
+				</tr>
 			</table>
 		</div>
 
@@ -95,6 +114,10 @@ MyColorPicker
 			var RALFA = 1;
 			var GALFA = 1;
 			var BALFA = 1;
+			var INrgb;
+			var INR = 255;
+			var ING = 255;
+			var INB = 255;
 
 			// inizializzazione variabili, collegandole ad ID dei bottoni
 			Rinc = document.getElementById("redP");
@@ -103,6 +126,10 @@ MyColorPicker
 			Gdec = document.getElementById("greenM");
 			Binc = document.getElementById("blueP");
 			Bdec = document.getElementById("blueM");
+			INrgb = document.getElementById("INrgb");
+			INR = document.getElementById("INR");
+			ING = document.getElementById("ING");
+			INB = document.getElementById("INB");
 
 			// definizione funzioni
 			/*
@@ -175,6 +202,35 @@ MyColorPicker
 				document.getElementById("containerRGB").style.background = "rgb("+RED+","+GREEN+","+BLUE+")";
 				document.getElementById("BBLUE").style.background = "rgba(0,0,255, "+BALFA+" )";
 				document.getElementById("containerRGB").innerHTML = "</br>rgb( "+RED+", "+GREEN+", "+BLUE+" )</br></br>";			}
+			function inpuTEXT(){
+				INrgb = document.getElementById("INrgb").value;
+				document.getElementById("containerRGB").style.background = ""+INrgb+"";
+				document.getElementById("containerRGB").innerHTML = "</br>"+INrgb+"</br></br>";}
+			function inSING(){
+				INR = document.getElementById("INR").value;
+				ING = document.getElementById("ING").value;
+				INB = document.getElementById("INB").value;
+				RED = INR;
+				if (RED>=255)
+					RED = 255;
+				if (RED<=0)
+					RED = 0;
+
+				GREEN = ING;
+				if (GREEN>=255)
+					GREEN = 255;
+				if (GREEN<=0)
+					GREEN = 0;
+
+				BLUE = INB;
+				if (BLUE>=255)
+					BLUE = 255;
+				if (BLUE<=0)
+					BLUE = 0;
+
+				document.getElementById("containerRGB").style.background = "rgb("+RED+","+GREEN+","+BLUE+")";
+				document.getElementById("containerRGB").innerHTML = "</br>rgb( "+RED+", "+GREEN+", "+BLUE+" )</br></br>";
+			}
 			// aggiungendo i relativi EVENT LISTENER alle variabili ( collegate ai tasti )
 			Rinc.addEventListener("click", redINC);
 			Rdec.addEventListener("click", redDEC);
@@ -182,6 +238,8 @@ MyColorPicker
 			Gdec.addEventListener("click", greenDEC);
 			Binc.addEventListener("click", blueINC);
 			Bdec.addEventListener("click", blueDEC);
+			INrgb.addEventListener("mouseover", inpuTEXT);
+			INR.addEventListener("mouseover", inSING);	ING.addEventListener("mouseover", inSING);	INB.addEventListener("mouseover", inSING);
 			
 		</script>
 	</body>
