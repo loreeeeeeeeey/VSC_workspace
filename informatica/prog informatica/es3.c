@@ -15,9 +15,8 @@ int main(){
     fflush(stdin);
 
     if ( n1 > n2)
-        printf("Il numero maggiore : %d",n1);
+        printf("Il numero maggiore : &d",n1);
     else
-        printf("Il numero maggiore: %d",n2);
-
+        printf("Il numero maggiore : &d",n2);
     return 0;
 }
