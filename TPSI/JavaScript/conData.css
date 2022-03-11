@@ -1,0 +1,41 @@
+			body{
+				text-align: center;
+				font-family: Helvetica;
+				background: rgb(132, 188, 248);
+				color: rgb(20, 86, 157);
+				font-weight: bold;
+			}
+			#esito{
+				background: white;
+				text-align: center;
+				font-weight: bold;
+				margin-top: 7%;
+				min-width: 60px;
+				min-height: 60px;
+				background: rgb(132, 188, 248);
+				color: rgb(20, 86, 157);
+			}
+			#giorno, #mese, #anno{
+				margin-top: 1.5%;
+				max-width: 100px;
+				min-height: 30px;
+				font-size: 1.01em;
+				background: rgb(132, 188, 248);
+				color: rgb(20, 86, 157);
+			}
+			#verifica{
+				text-align: center;
+				font-weight: bold;
+				min-width: 100px;
+				min-height: 30px;
+				color: rgb(20, 86, 157);
+				background: rgb(167, 210, 255);
+				margin-top: 1%;
+			}
+			h1{
+				font-size: 3.5em;
+				text-align: center;
+			}
+			p{
+				font-size: 1.2em;
+			}
