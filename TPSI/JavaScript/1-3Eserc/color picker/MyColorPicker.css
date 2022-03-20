@@ -1,0 +1,39 @@
+BODY{
+			text-align: center;
+			background:"pl.png";
+			color: black;
+		}
+		table{
+			margin-top: 25%;
+			border: solid 3px rgb( 130, 2, 220 );
+			background: white;
+			color: black
+		}
+		.center{
+			margin-left: 35%;
+			margin-right: 43%;
+		}
+		.containerRGB{
+			text-align: center;
+			color: black;
+		}
+		#redP , #redM, #greenP, #greenM, #blueP, #blueM{
+			text-align: center;
+			background-color: white;
+			color: black;
+			margin: 3% 0% 3% 0%;
+			min-width: 25px;
+			min-height: 25px;
+		}
+		#BRED{
+			background-color: rgba(255,0,0, 1.0);
+			padding: 5px 40px 5px 40px;
+		}
+		#BGREEN{
+			background-color: rgba(0,255,0, 1.0);
+			padding: 5px 40px 5px 40px;
+		}
+		#BBLUE{
+			background-color: rgba(0,0,255, 1.0);
+			padding: 5px 40px 5px 40px;
+		}
