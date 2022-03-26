@@ -1,0 +1,72 @@
+<!--
+
+    numero:     casella input
+    n. bit:     casella input
+
+    CODIFICA(bottone)
+
+    <div id="codifica">
+
+    se bit < del necessario
+        allora ERRORE
+    </div>
+
+
+    crea una tabella con tanti td quanti sono i bit
+
+
+
+    in JS (guardare array)
+        da visualizzare al contrario
+-->
+
+
+<html>
+    <head>
+        <title>Codifiche</title>
+        <style type="text/css">
+            h1{
+                margin-bottom: 15%;
+                text-align: center;
+            }
+            #codifica{
+                background: rgb(170,0,255);
+                color: antiquewhite;
+                padding-left: 10px;
+                padding-right: 10px;
+                padding-top: 6px;
+                padding-bottom: 6px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Codifiche numeriche</h1></br>
+        
+        <label for="num">Numero</label>
+        <input type="number" label="Numero" id="num"></br>
+        
+        <label for="nbit">N. bit</label>
+        <input type="number" value="N. bit" id="nbit"></br></br>
+
+        <input type="button" value="codifica" id="codifica">
+
+        <p id="ciao"></p>
+
+        <script>
+            
+
+
+            function codificami(){
+                document.getElementById("ciao").innerHTML += "ciao ";
+            }
+
+
+
+
+            var codifica = document.getElementById("codifica");
+            codifica.addEventListener("click",codificami);
+        </script>
+
+
+    </body>
+</html>
