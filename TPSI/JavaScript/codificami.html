@@ -29,7 +29,7 @@
                 margin-bottom: 15%;
                 text-align: center;
             }
-            #codifica{
+            #btn{
                 background: rgb(170,0,255);
                 color: antiquewhite;
                 padding-left: 10px;
@@ -37,19 +37,38 @@
                 padding-top: 6px;
                 padding-bottom: 6px;
             }
+            .casella{
+                margin-left: 5%;
+            }
         </style>
     </head>
     <body>
         <h1>Codifiche numeriche</h1></br>
-        
-        <label for="num">Numero</label>
-        <input type="number" label="Numero" id="num"></br>
-        
-        <label for="nbit">N. bit</label>
-        <input type="number" value="N. bit" id="nbit"></br></br>
+        <div class="casella">
+            <label for="num">Numero</label>
+            <input type="number" label="Numero" id="decimale"></br>
+            
+            <label for="nbit">N. bit</label>
+            <input type="number" value="N. bit" id="nbit"></br></br>
 
-        <input type="button" value="codifica" id="codifica">
+            <input type="button" value="codifica" id="btn"></br></br>
 
+
+            <table border="1px">
+                <tr>
+                    <td id="bit7">0</td>
+                    <td id="bit6">0</td>
+                    <td id="bit5">0</td>
+                    <td id="bit4">0</td>
+                    <td id="bit3">0</td>
+                    <td id="bit2">0</td>
+                    <td id="bit1">0</td>
+                    <td id="bit0">0</td>
+                </tr>
+            </table>
+
+
+        </div>
         <p id="ciao"></p>
 
         <script>
@@ -57,7 +76,46 @@
 
 
             function codificami(){
-                document.getElementById("ciao").innerHTML += "ciao ";
+
+                /*
+            inutile, era da fare con una table preesistente
+
+
+            1.0 devo creare
+                table
+                righe
+                colonne
+            1.1 creare il testo che deve essere contenuto in
+                table
+                colonne
+                righe
+            1.2 "appendere il bambino al padre"
+                appendere il testo alla colonna
+                appendere il testo alla riga
+                apendere il testo alla table
+            1.3 "appendere il bambino al padre"
+                appendere le colonne alle righe
+                appendere le righe alla table
+                
+                
+                */
+
+            //  document.querySelector("#bit7").innerHTML = "";
+
+                let bit = "bit";        // per passare tra i vari ID dei bit
+                let dec = document.querySelector("#decimale").innerHTML;
+
+                for(let i = 0; i < 8; i++ ){
+                    bit = "bit" + i;                                    // bit aumenta il suo valore insieme al ciclo
+                                                                        // autoincremento di 1
+                    document.getElementById(bit).innerHTML = dec % 2;   // prende l'id della casella BIT e gli mette dentro il NUMERO diviso 2
+
+                    dec = Math.floor(dec / 2);                          // il NUMERO inserito viene DIVISO per 2, togliendo il resto
+                                                                        // si tengono quindi i numeri interi, no 0.5
+
+                }
+
+
             }
 
 
