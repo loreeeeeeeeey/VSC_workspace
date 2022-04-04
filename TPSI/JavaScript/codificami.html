@@ -1,0 +1,140 @@
+<!--
+
+    numero:     casella input
+    n. bit:     casella input
+
+    CODIFICA(bottone)
+
+    <div id="codifica">
+
+    se bit < del necessario
+        allora ERRORE
+    </div>
+
+
+    crea una tabella con tanti td quanti sono i bit
+
+
+
+    in JS (guardare array)
+        da visualizzare al contrario
+-->
+
+
+<html>
+    <head>
+        <title>Codifiche</title>
+        <style type="text/css">
+            h1{
+                margin-bottom: 5%;
+                text-align: center;
+            }
+            #btn{
+                background: rgb(170,0,255);
+                color: antiquewhite;
+                margin-left: 30px;
+                margin-top: 30px;
+                padding-left: 10px;
+                padding-right: 10px;
+                padding-top: 6px;
+                padding-bottom: 6px;
+            }
+            .casella{
+                margin-left: 5%;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Codifiche numeriche</h1></br>
+        <div class="casella">
+            <label for="num">Numero</label>
+            <input type="text" label="Numero" id="decimale"></br>
+            
+            <!-- 
+                <label for="nbit">N. bit</label>
+                <input type="number" value="N. bit" id="nbit"></br></br>
+            -->
+
+            <input type="button" value="codifica" id="btn"></br></br>
+
+
+            <table border="1px">
+                <tr>
+                    <td id="bit7">0</td>
+                    <td id="bit6">0</td>
+                    <td id="bit5">0</td>
+                    <td id="bit4">0</td>
+                    <td id="bit3">0</td>
+                    <td id="bit2">0</td>
+                    <td id="bit1">0</td>
+                    <td id="bit0">0</td>
+                </tr>
+            </table>
+            </br></br>
+
+            <p id="pageFault"></p>
+
+
+        </div>
+        <p id="ciao"></p>
+
+        <script>
+            
+            let i;
+            let bit;
+            let codifica = document.querySelector("#btn");
+            codifica.addEventListener("click", codificami);
+
+            function codificami(){
+
+                /*
+            inutile, era da fare con una table preesistente
+
+
+            1.0 devo creare
+                table
+                righe
+                colonne
+            1.1 creare il testo che deve essere contenuto in
+                table
+                colonne
+                righe
+            1.2 "appendere il bambino al padre"
+                appendere il testo alla colonna
+                appendere il testo alla riga
+                apendere il testo alla table
+            1.3 "appendere il bambino al padre"
+                appendere le colonne alle righe
+                appendere le righe alla table
+                
+                
+                */
+
+            //  document.querySelector("#bit7").innerHTML = "";
+
+                var dec = document.querySelector("#decimale").value;    // copio il valore del numero da convertire
+                if (dec > 255){                                         // se numero maggiore di 255 ( non rappresentabile)
+                    document.getElementById("pageFault").innerHTML ="Numero inserito non valido";
+                    document.querySelector("#pageFault").style.color = "rgb(200,0,0)";
+                }else {
+                    document.getElementById("pageFault").innerHTML ="";
+                }
+                for(let i=0; i<8; i++){                                 // ciclo for da 0 a 7
+                    bit = "#bit"+i;                                     // si cambia il valore di "bit" per potersi mouvere tra gli id
+                    var r = dec%2;                                      // variab RESTO, gli si assegna il resto
+                    document.querySelector(bit).innerHTML = r;          // si copia RESTO nella casella del TABLE
+                    dec = Math.floor(dec / 2);                          // si divide il numero per 2, togliendo decimali
+                    if(r == 0)                                          // se resto 0, casella rossa
+                        document.querySelector(bit).style = "color: rgb(200,0,0);";
+                    else                                                // se resto 0, casella verde
+                        document.querySelector(bit).style = "color: rgb(0,200,0);";
+                }
+
+
+            }
+
+        </script>
+
+
+    </body>
+</html>
