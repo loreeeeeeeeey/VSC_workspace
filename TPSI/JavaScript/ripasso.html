@@ -1,0 +1,46 @@
+<html>
+    <head>
+        <title>esempio js</title>
+        <style type="text/css">
+            body{
+                background-image: url("imac pro.png");
+            }
+            h1{
+                color: white;
+            }
+            p{
+                color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 id="olo">ciao</h1></br></br></br>
+        <input type="number" id="testo">
+        <p id="result">ciaooo</p>
+
+
+        <script>
+            
+            function cambiami(){
+            //  document.getElementById("result").innerHTML += ", ciao";    // per ora inutile, sovrascritto dopo :D
+                document.getElementById("result").style.color = "red";
+                let inser = document.getElementById("testo");
+                if ( inser.value == 1)
+                    document.getElementById("result").innerHTML= "1";
+                if ( inser.value == 2)
+                    document.getElementById("result").innerHTML= "2";
+                if ( inser.value == 3)
+                    document.getElementById("result").innerHTML= "3";
+            }
+            function inasp(){
+                document.getElementById("result").style.color = "green";
+            }
+            
+            var testoo = document.getElementById("olo");
+            testoo.addEventListener("mouseover", cambiami);
+            var pul = document.getElementById("testo");
+            pul.addEventListener("mouseover", inasp);
+
+        </script>
+    </body>
+</html>
