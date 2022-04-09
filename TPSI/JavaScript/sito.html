@@ -1,0 +1,104 @@
+<html>
+    <head>
+        <title>Maggiore o minore?</title>
+        <style type="text/css">
+            body{
+                font-family: Helvetica;
+            }
+            .numeri{
+                margin: 3px 3px 3px 3px;
+                text-align: right;
+            }
+            table{
+                text-align: center;
+            }
+            .verifica{
+                font-size: 1em;
+            }
+            #butVerifica{
+                font-size: 2em;
+                margin: 3px 3px 3px 3px;
+                background: white;
+            }
+            .celfinali{
+                font-size: 1.5em;
+            }
+        </style>
+    </head>
+    <body>
+
+        <table border="1px">
+            <tr>
+                <td>
+                    <input type="number" id="num1" class="numeri">
+                </td>
+                <td>
+                    <input type="number" id="num2" class="numeri">
+                </td>
+                <td>
+                    <input type="number" id="num3" class="numeri">
+                </td>
+            </tr>
+            <tr>
+                <td colspan="3" class="verifica">
+                    <input type="button" id="butVerifica" value="Verifica">
+                </td>
+            </tr colspan="3">
+            <tr>
+                <td>
+                    <p id="minore" class="celfinali">?</p>
+                </td>
+                <td>
+                    <p class="celfinali" id="centrale">&lt&gt</p>      <!--minore e maggiore-->
+                </td>
+                <td>
+                    <p id="maggiore" class="celfinali">?</p>
+                </td>
+            </tr>
+        </table>
+
+        <script>
+
+            function maggMin(){
+                var n1 = document.getElementById("num1").value;
+                var n2 = document.getElementById("num2").value;
+                var n3 = document.getElementById("num3").value;
+
+
+                var max = n1;       // inizializzazione maggiore e minore
+                var min = n1;
+                
+                if (n2 > max)       // cambiamento maggiore e minore se necessario
+                    max = n2;
+                if (n2 < min)
+                    min = n2;
+                if (n3 > max)
+                    max = n3;
+                if (n3 < min)
+                    min = n3;
+
+                document.getElementById("minore").innerHTML = min;      //metto dentro alla cella di testo il valore massimo inserito
+                document.getElementById("minore").style.background = "rgb(255,0,0)";
+
+                document.getElementById("maggiore").innerHTML = max;    //metto dentro alla cella di testo il valore massimo inserito
+                document.getElementById("maggiore").style.background = "rgb(0,255,0)";
+
+                if ( n1 < n2 < n3){     //se ordine crescente
+                    document.getElementById("minore").innerHTML = n1;
+                    document.getElementById("centrale").innerHTML = n2;
+                    document.getElementById("maggiore").innerHTML = n3;    
+                    document.getElementById("minore").style.background = "rgb(0,255,0)";
+                    document.getElementById("centrale").style.background = "rgb(0,255,0)";
+                    document.getElementById("maggiore").style.background = "rgb(0,255,0)";
+                }
+
+
+                console.log(" "+n1+" "+n2+" "+n3+"  ")
+            }
+
+
+            var verif = document.getElementById("butVerifica");
+            verif.addEventListener("click", maggMin);
+        </script>
+    </body>
+</html>
