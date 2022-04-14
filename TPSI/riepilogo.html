@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>riepilogo</title>
+		<style type="text/css">
+			body{
+				background: ivory;
+				color:rgb(73, 37, 10);
+			}
+			a{
+				text-decoration: underline;
+				text-decoration-color: ivory;
+				color:rgb(73, 37, 10);
+				border-bottom: solid 2px plum;
+				margin-top: 2px;
+				margin-bottom: 2px;
+			}
+			.bc{
+				color:rgb(73, 37, 10);
+			}
+			h1{
+				text-align: center;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>riepilogo</h1>	<input type="button" id="switch">
+		<h2>html e css</h2>
+		<a class="bc" href="HTML CSS/prog_html/chisiamo.html">progetto realizzato per natale</a> </br>
+		<a class="bc" href="HTML CSS/prov1/prova.html">progetto realizzato per natale</a> </br>
+		<a class="bc" href="HTML CSS/prov2_CSS/finlandiaCSS.html">progetto realizzato per natale</a> </br>
+		<a class="bc" href="HTML CSS/prov2_CSS/provaLayout.html">progetto realizzato per natale</a> </br>
+		<a class="bc" href="HTML CSS/similWIKI/WIKI_MachuPicchu.html">progetto realizzato per natale</a> </br>
+		<h2>javascript</h2>
+		raccolta dei primi tre esercizi
+		<ul>
+			<li>calcolatrice</li>
+			<a class="bc" href="JavaScript/1-3Eserc/calculator/Calcolatrice.html">calcolatrice a due operatori</a> </br>
+			<a class="bc"href="JavaScript/1-3Eserc/CalcTasti.html">calcolatrice a tasti, non funzionante</a> </br>
+			<li>color picker</li>
+			<a class="bc" href="JavaScript/1-3Eserc/color picker/MyColorPicker.html">color picker</a> </br>
+			<li>controllo della data</li>
+			<a class="bc" href="JavaScript/1-3Eserc/date checker/conData.html">controllo se la data inserita esiste</a> </br>
+
+		</ul>
+		<a class="bc" href="JavaScript/1-3Eserc/for.html">stampa di n volte di elementi in una lista</a> </br>
+		<a class="bc" href="JavaScript/codificami.html">codifica in binario di un numero dato</a> </br>
+		<a class="bc" href="JavaScript/ripasso.html">ripasso delle funzionalita' imparate</a> </br>
+		<a class="bc" href="JavaScript/sito.html">verifica, corretta da me</a> </br>
+		<script>
+
+			function switchm(){
+				let y;
+				document.querySelector("body").style.background="black";
+				document.querySelector("body").style.color="lightgrey";
+			}
+
+			let cambio= document.getElementById("switch");
+			cambio.addEventListener("click", switchm);
+		</script>
+	</body>
+</html>
