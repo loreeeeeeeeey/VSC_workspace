@@ -1,19 +1,32 @@
+<!DOCTYPE html>
 <html>
     <head>
+        <title>caricamento...</title>
         <style type="text/css">
             body{
                 text-align: center;
+                font-family: 'MingLiU-ExtB';
+                background: ivory;
             }
             td{
                 width: 20px;
                 height: 20px;
             }
+            table{
+                margin: auto;
+            }
+            #linear, #alternate{
+                font-family: 'MingLiU-ExtB';
+                font-size: 1.3em;
+                background: ivory;
+            }
         </style>
     </head>
     <body>
-
-        <input type="button" value="linear" id="lineare">
-        <input type="button" value="alternate" id="alternare">
+        <h1> setTimeout fa gettare</h1>
+        <input type="button" value="linear" id="linear">
+        <input type="button" value="alternate" id="alternate">
+        <p id="paragrafo"></p>
 
         <table border="1">
             <tr>
@@ -34,23 +47,99 @@
 
 
         <script>
-            let c = "c";
-            let bit = "bit";        // per passare tra i vari ID dei bit
+            const delay = 500;
+            const delay2 = 900;
+            function carica(casella, colore){         // cambio colore
+                document.getElementById(casella).style.background=colore;
+            }
+
+            function lineareF(){
+                
+                var c;              // per passare tra i vari ID dei bit
+
+                
+
 
                 for(let i = 1; i < 11; i++ ){
+                //    c = "c" + i;
+
+                //    console.log(c)
+
+                //    setTimeout(carica, 1000, c);
+                    setTimeout(function(){
+                        c = "c" + i;
+                        carica(c, "green");
+                        console.log(i);
+                        
+                        setTimeout(function(){
+                            if(i == 10){
+                            for(let y = 1; y < 11; y++){
+                                c = "c" + y;
+                                carica(c, "white");
+                                }
+                            }
+                        }, delay);
 
 
-                    c = "c" + i;
-                    document.getElementById(c).style.background="green";
-                }
+                    }, delay * i);
+                    
+                    console.log("for");
 
-            function carica(){
+                    }
+
+                
+
+                
+
+                console.log("fine");
+            }
+            function alternateF(){
+
+                
+                var c;              // per passare tra i vari ID dei bit
+
+                
+
+
+                for(let i = 1; i < 11; i++ ){
+                //    c = "c" + i;
+
+                //    console.log(c)
+
+                //    setTimeout(carica, 1000, c);
+                    setTimeout(function(){
+                        c = "c" + i;
+                        carica(c, "green");
+                        console.log(i);
+                        let y = 1.7;
+                        setTimeout(function(){
+                            for(y = 1; y < 11; y++){
+                                c = "c" + y;
+                                carica(c, "white");
+                                }
+                            
+                        }, delay * y );
+
+
+                    }, delay * i);
+                    
+                    console.log("for");
+
+                    }
+
+                
+
+                
+
+                console.log("fine");
                 
             }
-            setTimeout(carica, 500);
 
-
-
+            
+            var lineare = document.getElementById("linear");
+            lineare.addEventListener("click", lineareF);
+            var alternate = document.getElementById("alternate");
+            alternate.addEventListener("click", alternateF);
 
         </script>
     </body>

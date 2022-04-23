@@ -4,14 +4,11 @@ BODY{
 			color: black;
 		}
 		table{
-			margin-top: 25%;
+			margin: auto;
+			margin-top: 10%;
 			border: solid 3px rgb( 130, 2, 220 );
 			background: white;
 			color: black
-		}
-		.center{
-			margin-left: 35%;
-			margin-right: 43%;
 		}
 		.containerRGB{
 			text-align: center;

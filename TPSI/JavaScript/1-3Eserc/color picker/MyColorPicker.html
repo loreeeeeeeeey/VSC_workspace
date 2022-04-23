@@ -14,57 +14,55 @@ MyColorPicker
 		<title>Color Picker</title>
 		<link rel="stylesheet" href="MyColorPicker.css">
 	</head>
-	<body background="pl.png";>
-		<div class="center">
-			<table border="1px">
-				<tr>
-					<td id="BRED"></td>
-					<td id="BGREEN"></td>
-					<td id="BBLUE"></td>
-				</tr>
-					<td text-align="center">
-							<input type="button" value="+" id="redP">
-							<input type="button" value="-" id="redM">
-					</td>
-					<td>
-							<input type="button" value="+" id="greenP">
-							<input type="button" value="-" id="greenM">
-					</td>
-					<td>
-							<input type="button" value="+" id="blueP">
-							<input type="button" value="-" id="blueM">
-					</td>
-					
+	<body background="pl.png">
+		<table border="1px">
+			<tr>
+				<td id="BRED"></td>
+				<td id="BGREEN"></td>
+				<td id="BBLUE"></td>
+			</tr>
+				<td text-align="center">
+						<input type="button" value="+" id="redP">
+						<input type="button" value="-" id="redM">
+				</td>
+				<td>
+						<input type="button" value="+" id="greenP">
+						<input type="button" value="-" id="greenM">
+				</td>
+				<td>
+						<input type="button" value="+" id="blueP">
+						<input type="button" value="-" id="blueM">
+				</td>
+				
 		
-				</tr>
-				<tr>
-					<td colspan ="3">
-						<div class="containerRGB" id="containerRGB">
-							<p>rgb( 255, 255, 255 )</p>
-						</div>
-					</td>
-				</tr>
-				<tr>
-					<td colspan="3">
-						<input type="text" id="INrgb" value="rgb( 255, 255, 255 )">
-					</td>
-				</tr>
-				<tr>
-					<td>
-						<input type="number" id="INR" value="255">
-						<label for="INR">RED</label>
-					</td>
-					<td>
-						<input type="number" id="ING" value="255">
-						<label for="ING">GREEN</label>
-					</td>
-					<td>
-						<input type="number" id="INB" value="255">
-						<label for="INB">BLUE</label>
-					</td>
-				</tr>
-			</table>
-		</div>
+			</tr>
+			<tr>
+				<td colspan ="3">
+					<div class="containerRGB" id="containerRGB">
+						<p>rgb( 255, 255, 255 )</p>
+					</div>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="3">
+					<input type="text" id="INrgb" value="rgb( 255, 255, 255 )">
+				</td>
+			</tr>
+			<tr>
+				<td>
+					<input type="number" id="INR" value="255">
+					<label for="INR">RED</label>
+				</td>
+				<td>
+					<input type="number" id="ING" value="255">
+					<label for="ING">GREEN</label>
+				</td>
+				<td>
+					<input type="number" id="INB" value="255">
+					<label for="INB">BLUE</label>
+				</td>
+			</tr>
+		</table>
 
 		<script>
 			
