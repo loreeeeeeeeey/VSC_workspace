@@ -1,0 +1,57 @@
+<html>
+    <head>
+        <style type="text/css">
+            body{
+                text-align: center;
+            }
+            td{
+                width: 20px;
+                height: 20px;
+            }
+        </style>
+    </head>
+    <body>
+
+        <input type="button" value="linear" id="lineare">
+        <input type="button" value="alternate" id="alternare">
+
+        <table border="1">
+            <tr>
+                <td id="c1"></td>
+                <td id="c2"></td>
+                <td id="c3"></td>
+                <td id="c4"></td>
+                <td id="c5"></td>
+                <td id="c6"></td>
+                <td id="c7"></td>
+                <td id="c8"></td>
+                <td id="c9"></td>
+                <td id="c10"></td>
+            </tr>
+        </table>
+
+
+
+
+        <script>
+            let c = "c";
+            let bit = "bit";        // per passare tra i vari ID dei bit
+
+                for(let i = 1; i < 11; i++ ){
+
+
+                    c = "c" + i;
+                    document.getElementById(c).style.background="green";
+                }
+
+            function carica(){
+                
+            }
+            setTimeout(carica, 500);
+
+
+
+
+        </script>
+    </body>
+</html>
