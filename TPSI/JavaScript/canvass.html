@@ -13,15 +13,22 @@
                 margin-top: 100px;
                 background-color: antiquewhite;
             }
+            #sDavide{
+                background-color: rgb(88, 160, 226);
+            }
         </style>
     </head>
     <body>
         <h1>myCanvas</h1>
         <canvas id="myCanvas" style="border:1px solid #000000" width="300" height="300"></canvas>
+        </br>
+        <!--
+        <canvas id="sDavide" style="border:1px solid #000000" width="600" height="600"></canvas>
+        -->
         <script>
             var can = document.getElementById("myCanvas");
             var contx = can.getContext("2d");
-        /*    
+/*    
             contx.moveTo(0, 0);     // punto d'inizio
             contx.lineTo(100, 100); // linea fino a 
             contx.lineTo(0, 200);
@@ -38,15 +45,32 @@
 
             contx.moveTo(100, 100);
             contx.lineTo(0,100);
-            */
+*/
 
-            // cerchio
+    // cerchio
             contx.beginPath();  // punto d'inizio
             contx.arc(200, 100, 50, 0, 1.5 * Math.PI);    // x, y, raggio, angolo d'inizio, angolo termine
 
 
 
             contx.stroke();
+/*
+    // israele
+            var can2 = document.getElementById("sDavide");
+            var con2 = can2.getContext("2d");
+
+            con2.moveTo(300, 0);
+            con2.lineTo(0, 450);
+            con2.lineTo(600, 450);
+            con2.lineTo(300, 0);
+
+            con2.moveTo(0, 150);
+            con2.lineTo(600, 150);
+            con2.lineTo(300, 600);
+            con2.lineTo(0, 150);
+
+            con2.stroke();
+*/
         </script>
     </body>
 </html>
