@@ -17,12 +17,13 @@
     </head>
     <body>
         <h1>myCanvas</h1>
-        <canvas id="myCanvas" style="border:1px solid #000000" width="300" height="200"></canvas>
+        <canvas id="myCanvas" style="border:1px solid #000000" width="300" height="300"></canvas>
         <script>
             var can = document.getElementById("myCanvas");
             var contx = can.getContext("2d");
-            contx.moveTo(0, 0);
-            contx.lineTo(100, 100);
+        /*    
+            contx.moveTo(0, 0);     // punto d'inizio
+            contx.lineTo(100, 100); // linea fino a 
             contx.lineTo(0, 200);
 
             contx.moveTo(150, 100);
@@ -37,13 +38,16 @@
 
             contx.moveTo(100, 100);
             contx.lineTo(0,100);
-
+            */
 
             // cerchio
-            
+            contx.beginPath();  // punto d'inizio
+            contx.arc(200, 100, 50, 0, 1.5 * Math.PI);    // x, y, raggio, angolo d'inizio, angolo termine
+
 
 
             contx.stroke();
         </script>
     </body>
+</html>
 </html>
