@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <title>canvas prova</title>
+        <style type="text/css">
+            body{
+                text-align: center;
+                background-color: ivory;
+            }
+            h1{
+                color:rgb(167, 94, 5);
+            }
+            #myCanvas{
+                margin-top: 100px;
+                background-color: antiquewhite;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>myCanvas</h1>
+        <canvas id="myCanvas" style="border:1px solid #000000" width="300" height="200"></canvas>
+        <script>
+            var can = document.getElementById("myCanvas");
+            var contx = can.getContext("2d");
+            contx.moveTo(0, 0);
+            contx.lineTo(100, 100);
+            contx.lineTo(0, 200);
+
+            contx.moveTo(150, 100);
+            contx.lineTo(150, 200);
+
+            contx.moveTo(300, 0);
+            contx.lineTo(200, 100);
+            contx.lineTo(300, 200);
+
+            contx.moveTo(300, 100);
+            contx.lineTo(200, 100);
+
+            contx.moveTo(100, 100);
+            contx.lineTo(0,100);
+
+
+            // cerchio
+            
+
+
+            contx.stroke();
+        </script>
+    </body>
+</html>
