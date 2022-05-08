@@ -58,9 +58,11 @@
         
         </div>
         <script>
+/*
             var can = document.getElementById("myCanvas");
             var contx = can.getContext("2d");
             contx.stroke();
+*/
 /*    
             contx.moveTo(0, 0);     // punto d'inizio
             contx.lineTo(100, 100); // linea fino a 
@@ -100,12 +102,12 @@
 */
 
 // non funziona :(
-            const cAnim = document.getElementById("myCanvAnimated");
-            const ctx = cAnim.getContext("2d");
+            var cAnim = document.getElementById("myCanvAnimated");
+            var ctx = cAnim.getContext("2d");
 
             ctx.strokeStyle = "black";      // colore "penna"
-            ctx.lineWidth=5;              // dimensione "penna"
-            ctx.beginPath();
+            ctx.lineWidth=5;                // dimensione "penna"
+            ctx.beginPath();                // punto d'inizio
             ctx.moveTo(250, 100);
             ctx.lineTo(250, 300);
             ctx.lineTo(300, 300);
@@ -118,9 +120,9 @@
                 ctx.strokeStyle = "black";      // colore "penna"
                 ctx.lineWidth=5;              // dimensione "penna"
                 ctx.beginPath();
-                ctx.moveTo(offsetX+250, offsetY+100);
-                ctx.lineTo(offsetX+250, offsetY+300);
-                ctx.lineTo(offsetX+300, offsetY+300);
+                ctx.moveTo(offsetX, offsetY);
+                ctx.lineTo(offsetX, offsetY+200);
+                ctx.lineTo(offsetX+50, offsetY+200);
 
                 ctx.stroke();
                 
@@ -134,6 +136,7 @@
                 // per cancellare il contenuto precedente
                 // altrimenti ripete i disegni e si sovrappongono
                 // quindi disegno un rettangolo bianco su tutto
+                ctx.fillStyle="white";
                 ctx.beginPath();
                 ctx.rect(0, 0, 500, 500);
                 ctx.fill();
@@ -141,15 +144,14 @@
 
 
                 // da aggiornare con file su classroom
-                writeL(ctx, 250, 100);
+                writeL(ctx, 250, 100 + tmpY);
                 if (tmpY > 100){
-
+                    tmpY = 0;
                 }
+                    tmpY+= 2;   // di quanta y si sposta ad ogni itnervallo
                 
                 
-                
-                tmpY+= 20;  // di quanta y si sposta ad ogni itnervallo
-            }, 2500);
+            }, 10);
 
 
 
