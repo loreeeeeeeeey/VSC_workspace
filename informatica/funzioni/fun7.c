@@ -20,7 +20,7 @@ void printDivisori(int );
  *@brief funzione che riceve un valore e restituisce il numero di divisori trovati come return.
  *@param int Primo numero
  */
-void getNumeroDivisori(int);
+int getNumeroDivisori(int);
 
 int main(){
    int n1, n2;
@@ -61,12 +61,12 @@ int getNumeroDivisori(int _n){
    int div;
    int cnt; 
    printf("Inserire un numero: ");
-   scanf("%d", &n);
+   scanf("%d", &_n);
    fflush(stdin);
 
-   for(div = 1; div <= _n; div++){
+   for(div = 1; div <= _n; div++)
       if (_n % div == 0 )
-         cnt++);
-      printf("Numero di divisori trovati: %d", cnt)
-   }
+         cnt++;
+   printf("Numero di divisori trovati: %d", cnt);
+   return cnt;
 }

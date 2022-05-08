@@ -30,7 +30,7 @@ int writeMenu();
  * @brief Genera matrice casuale e calcola il valor medio.
  * @param int altezza
  * @param int larghezza
- * @return int valore medio
+ * @return float valore medio
 */
 float getMediaMatrice(int);
 
