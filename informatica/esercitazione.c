@@ -4,7 +4,7 @@
 /**
  * @brief  se i due parametri sono 0 accetta qualunque numero
    in input, se i due parametri sono diversi da zero con p1 < p2 accetta in input solo valori compresi tra p1
-   e p2 estremi compresi, se p1=0 e p2>0 allora accetta qualunque valore positivo finché non viene inserito
+   e p2 estremi compresi, se p1=0 e p2>0 allora accetta qualunque valore positivo finchÃ© non viene inserito
    un valore inferiore a p2; tutti gli altri casi restituisce -1.
  * 
  * @param int estremo minore
@@ -26,24 +26,27 @@ int getMaxValue(int, int, int);
 /**
  * @brief 
  * 
- * @param int n1 
- * @param int n2 
- * @param int n3 
+ * @param int n1 numero 1
+ * @param int n2 numero 2
+ * @param int n3 numero 3
  * @param int ordine 0 -> decrescente, 1 -> crescente
  */
-void orderValues(int n1, int n2, int n3, int ordine);
+void orderValues(int , int , int , int );
 /**
- * @brief 
+ * @brief scambia valori delle variabili passati come parametri
  * 
- * @param int *n1 
- * @param int *n2 
+ * @param int *n1 valore da scambiare
+ * @param int *n2 valore da scambiare
  */
-void swapValue(*int, *int);
+void swapValue(int *n1, int *n2);
 
 int main(){
 	
 	int p1 = 1;
 	int p2 = 3;
+	int n1 = 2;
+	int n2 = 234;
+	int n3 = 0;
 	
 	int nIns = inputNumber ( p1,p2);
 	printf("%d", nIns);
@@ -99,4 +102,23 @@ int getMaxValue( int n1, int n2, int n3){
 	if (max < n3)
 		max = n3;
 	return max;
+}
+
+
+void orderValues(int n1, int n2, int n3, int ordine){
+	if (ordine == 0){		// ordine decrescente
+		if ()
+	}
+	if (ordine == 1){		// ordine decrescente
+		
+	}
+	printf("")
+}
+
+
+
+void swapValue(int *n1, int *n2){
+	int tmp = *n1;
+	*n1 = *n2;
+	*n2 = *n1;
 }
