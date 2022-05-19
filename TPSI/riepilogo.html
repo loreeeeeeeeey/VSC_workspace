@@ -7,6 +7,7 @@
 				background: ivory;
 				color:rgb(73, 37, 10);
 			}
+            
 			a{
 				text-decoration: underline;
 				text-decoration-color: ivory;
@@ -15,13 +16,19 @@
 				margin-top: 2px;
 				margin-bottom: 2px;
 			}
+            .chiaro{
+                color: rgb(73, 37, 10);
+            }
+            scuro{
+                color: ivory;
+            }
 			#switch{
 				float: right;
 				min-height: 50px;
 				min-width: 29px;
 				background-image: url(riepilogoItems/INT_L.png);
 			}
-			.bc{
+            .bc{
 				color:rgb(73, 37, 10);
 			}
 			h1{
@@ -58,12 +65,35 @@
 		</ol>
 		<script>
 			var cntClick = 0;
+            
 			function switchm(){
 				
+                // aggiungere e rimuovere classe ad un elemento, si cambia tema piu' velocemente
+
+
+
 				if (cntClick%2==0){		// se pari --> se chiaro
+/*
 					document.getElementById("switch").style.backgroundImage="url(riepilogoItems/INT_D.png)";	//cambio immagine interruttore
 					document.querySelector("body").style.background="black";
-					document.querySelector("body").style.color="ivory";
+				//	document.querySelector("body").style.color="black";
+
+                    document.querySelector("a").style.color="ivory";
+
+                    let links = document.querySelectorAll("a");
+
+                    for(let i = 0; i < links.length; i++){  // è un vettore, scorre tutti gli elementi
+                        links[i].style.color="ivory";       // dallo 0 all'ultimo
+                    }
+
+                    for(let el of document.querySelectorAll("a")){
+                        el.style.color="ivory";             // scorre tutti gli elementi che trova
+                    }
+
+                    document.querySelectorAll("a").map(el => {  // sfrutta proprietà dei vettori in javascript, cambia tutti gli elementi uno ad uno
+                        el.style.color="ivory";
+                    });
+*/
 				} else{
 					document.getElementById("switch").style.backgroundImage="url(riepilogoItems/INT_L.png)";	//cambio immagine interruttore
 					document.querySelector("body").style.background="ivory";
