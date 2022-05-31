@@ -1,26 +1,30 @@
+
 <!DOCTYPE html>
 <html>
 	<head>
 		<title>riepilogo</title>
 		<style type="text/css">
 			body{
-				background: ivory;
-				color:rgb(73, 37, 10);
+				background-color: ivory;
+				color:rgb(49, 25, 7);
 			}
             
 			a{
 				text-decoration: underline;
 				text-decoration-color: ivory;
-				color:rgb(73, 37, 10);
+				color:rgb(49, 25, 7);
+				background-color: ivory;
 				border-bottom: solid 2px plum;
 				margin-top: 2px;
 				margin-bottom: 2px;
 			}
             .chiaro{
-                color: rgb(73, 37, 10);
+                background-color: ivory;
+				color: rgb(49, 25, 7);
             }
-            scuro{
-                color: ivory;
+            .scuro{
+                background-color: rgb(49, 25, 7);
+				color: ivory;
             }
 			#switch{
 				float: right;
@@ -71,37 +75,58 @@
                 // aggiungere e rimuovere classe ad un elemento, si cambia tema piu' velocemente
 
 
-
+		/*
 				if (cntClick%2==0){		// se pari --> se chiaro
-/*
+
 					document.getElementById("switch").style.backgroundImage="url(riepilogoItems/INT_D.png)";	//cambio immagine interruttore
 					document.querySelector("body").style.background="black";
 				//	document.querySelector("body").style.color="black";
-
                     document.querySelector("a").style.color="ivory";
-
                     let links = document.querySelectorAll("a");
-
                     for(let i = 0; i < links.length; i++){  // è un vettore, scorre tutti gli elementi
                         links[i].style.color="ivory";       // dallo 0 all'ultimo
                     }
-
                     for(let el of document.querySelectorAll("a")){
                         el.style.color="ivory";             // scorre tutti gli elementi che trova
                     }
-
                     document.querySelectorAll("a").map(el => {  // sfrutta proprietà dei vettori in javascript, cambia tutti gli elementi uno ad uno
                         el.style.color="ivory";
                     });
-*/
+
 				} else{
 					document.getElementById("switch").style.backgroundImage="url(riepilogoItems/INT_L.png)";	//cambio immagine interruttore
 					document.querySelector("body").style.background="ivory";
 					document.querySelector("body").style.color="rgb(73, 37, 10)";
 				}
-				
-				
-				
+		*/		
+		// con add / remove class
+				let links = document.querySelectorAll("a");
+				if (cntClick % 2 == 0){
+					document.querySelector("body").classList.add("scuro");
+					for(let i = 0; i < links.length; i++){
+                    //    links[i].style="scuro";
+					
+						links[i].classList.remove("chiaro");
+						links[i].classList.add("scuro");
+
+					}
+					
+					
+					console.log("pari");
+				} else {
+							
+					for(let i = 0; i < links.length; i++){
+                    //    links[i].style="chiaro";
+						links[i].classList.remove("scuro");
+						links[i].classList.add("chiaro");
+					}
+					document.querySelector("body").style="chiaro";
+					console.log("dispari");
+				}
+
+
+
+
 				cntClick++;
 			}
 
