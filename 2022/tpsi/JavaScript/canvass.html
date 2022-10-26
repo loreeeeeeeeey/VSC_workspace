@@ -1,0 +1,160 @@
+<!--
+    PER FARE OMBRA
+    box-shadow
+
+
+
+-->
+
+
+<html>
+    <head>
+        <title>canvas prova</title>
+        <style type="text/css">
+            body{
+                text-align: center;
+                background-color: ivory;
+            }
+            h1{
+                color:rgb(167, 94, 5);
+                margin-bottom: 100px;
+            }
+            #myCanvas{
+                background-color: antiquewhite;
+            }
+            #sDavide{
+                background-color: rgb(88, 160, 226);
+            }
+            #myCanvAnimated{
+                background-color: bisque;
+                box-shadow: 
+                1px 1px 1px 1px rgba(0,0,0,0.97),
+                -1px -0.5px 3px rgba(0,0,0,0.97);
+                border-radius: 8px;
+                width: 500px;
+                height: 500px;
+            }
+            #display{
+                display: flex;
+                justify-content: center;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>myCanvas</h1>
+        <div id="display">
+            <!--
+            <canvas id="myCanvas" style="border:1px solid #000000" width="300" height="300"></canvas>
+            -->
+            <!--
+            </br>
+            <canvas id="sDavide" style="border:1px solid #000000" width="600" height="600"></canvas>
+            </br>
+            -->
+            </br>
+            </br>
+            <canvas id="myCanvAnimated" style="border:1px solid #000000" width="500" height="500"></canvas>
+        
+        
+        </div>
+        <script>
+/*
+            var can = document.getElementById("myCanvas");
+            var contx = can.getContext("2d");
+            contx.stroke();
+*/
+/*    
+            contx.moveTo(0, 0);     // punto d'inizio
+            contx.lineTo(100, 100); // linea fino a 
+            contx.lineTo(0, 200);
+            contx.moveTo(150, 100);
+            contx.lineTo(150, 200);
+            contx.moveTo(300, 0);
+            contx.lineTo(200, 100);
+            contx.lineTo(300, 200);
+            contx.moveTo(300, 100);
+            contx.lineTo(200, 100);
+            contx.moveTo(100, 100);
+            contx.lineTo(0,100);
+*/
+/*
+    // cerchio
+            contx.beginPath();  // punto d'inizio
+            contx.arc(200, 100, 50, 0, 1.5 * Math.PI);    // x, y, raggio, angolo d'inizio, angolo termine
+
+
+
+            contx.stroke();
+*/
+/*
+    // israele
+            var can2 = document.getElementById("sDavide");
+            var con2 = can2.getContext("2d");
+            con2.moveTo(300, 0);
+            con2.lineTo(0, 450);
+            con2.lineTo(600, 450);
+            con2.lineTo(300, 0);
+            con2.moveTo(0, 150);
+            con2.lineTo(600, 150);
+            con2.lineTo(300, 600);
+            con2.lineTo(0, 150);
+            con2.stroke();
+*/
+
+// non funziona :(
+            var cAnim = document.getElementById("myCanvAnimated");
+            var ctx = cAnim.getContext("2d");
+
+            ctx.strokeStyle = "black";      // colore "penna"
+            ctx.lineWidth=5;                // dimensione "penna"
+            ctx.beginPath();                // punto d'inizio
+            ctx.moveTo(250, 100);
+            ctx.lineTo(250, 300);
+            ctx.lineTo(300, 300);
+
+            ctx.stroke();
+
+            // per disegnare L da coordinate date
+            function writeL(ctx, offsetX, offsetY){
+
+                ctx.strokeStyle = "black";      // colore "penna"
+                ctx.lineWidth=5;              // dimensione "penna"
+                ctx.beginPath();
+                ctx.moveTo(offsetX, offsetY);
+                ctx.lineTo(offsetX, offsetY+200);
+                ctx.lineTo(offsetX+50, offsetY+200);
+
+                ctx.stroke();
+                
+            }
+            writeL(ctx, 50, 200);
+
+//  imposta intervallo (2,5 secondi)
+    //  funzione che fa "rimbalzare" la L
+            let tmpY = 0;
+            setInterval(function(){
+                // per cancellare il contenuto precedente
+                // altrimenti ripete i disegni e si sovrappongono
+                // quindi disegno un rettangolo bianco su tutto
+                ctx.fillStyle="white";
+                ctx.beginPath();
+                ctx.rect(0, 0, 500, 500);
+                ctx.fill();
+
+
+
+                // da aggiornare con file su classroom
+                writeL(ctx, 250, 100 + tmpY);
+                if (tmpY > 100){
+                    tmpY = 0;
+                }
+                    tmpY+= 2;   // di quanta y si sposta ad ogni itnervallo
+                
+                
+            }, 10);
+
+
+
+        </script>
+    </body>
+</html>

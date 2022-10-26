@@ -1,0 +1,19 @@
+esempi.c
+
+valore assoluto
+solo con if
+
+esempio2.c
+
+età minorenne/maggiorenne/adolescente
+con if e &&
+
+es3.c
+
+determinazione del numero maggiore tra i DUE inseriti
+con if else 
+
+es4.c
+
+kernel style if else
+classificazione bevanda alcolica

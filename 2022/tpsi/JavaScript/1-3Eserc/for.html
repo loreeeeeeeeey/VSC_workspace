@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>for</title>
+        <style class="text/css">
+            BODY{
+                font-family:'Helvetica', Courier, monospace;
+            }
+
+        </style>
+    </head>
+    <body>
+        <ol>
+            <li>lista di 100 elementi con ciclo for</li>
+        </ol>
+        <script>
+            var el = document.querySelector("ol");      // si assegna alla variabile "el" una classe css(in questo caso OL)
+            for (var i = 0; i<100; i++){                // ciclo for
+                var item = document.createElement("li");// si assegna alla variabile item l'azione di creare un elemento ( in questo caso LI)
+                item.innerHTML ="testo a schermo";      // elemento che sarà visualizzabile sotto forma di html(visibile a schermo)
+                el.appendChild(item);                   // si appende il figlio ITEM al "padre" EL
+            }
+        </script>
+    </body>
+</html>

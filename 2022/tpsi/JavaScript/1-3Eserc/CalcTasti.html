@@ -1,0 +1,229 @@
+<!--sito3
+    Calcolatrice v3
+
+    si possono inserire valori e compaiono nel minidisplay:
+    -non memorizza il primo numero
+    -non memorizza il secondo numero
+    -non memorizza l'operatore
+
+-->
+<!DOCTYPE html>
+
+<html>
+    <head>
+        <title>Calcolatrice</title>
+        <meta charset="UTF-8">
+        <style class="text/css">
+            body{
+                font-family:Helvetica;
+				background-color: rgb(231, 201, 255);
+				text-align:center;
+            }
+            h1{
+                color: blueviolet;
+                font-style: italic;
+                text-align: center;
+				padding-top: 1.3em;
+				padding-bottom: 2.5em;
+            }
+            h2{
+                text-align: center;
+                color:crimson;
+				padding-top: 1.2em;
+				padding-bottom: 1.2em;
+            }
+            button{
+                background-color:rebeccapurple;
+                color:white;
+            }
+            #miniDisplay{
+                text-align: center;
+                height: 2em;
+                border: solid 1px rgb(43, 38, 38);
+                max-width: 150px;
+                margin-left: 45%;
+                margin-right: 45%;
+            }
+            .tasti{
+                background-color:rebeccapurple;
+                font-size: 1.2em;
+                color:white;
+                margin-left: 10px;
+
+                min-height: 35px;
+                max-height: 35px;
+                min-width: 55px;
+                max-width: 55px;
+            }
+            .uguale{
+                background-color:rgb(133, 14, 14);
+                color:white;
+                font-size: 1.2em;
+                margin-left: 10px;
+                min-height: 35px;
+                max-height: 35px;
+                min-width: 125px;
+                max-width: 125px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>CALCOLATRICE v3</h1>
+        <script>
+            // dichiarazione variabili
+            
+			var uno;
+			var due;
+			var tre;
+			var per;
+			var quattro;
+			var cinque;
+			var sei;
+			var meno;
+			var sette;
+			var otto;
+			var nove;
+			var piu;
+			var zero;
+			var diviso;
+			var uguale;
+            var canc;
+        </script>
+
+        <p id="miniDisplay" style="background: darkgray;"></p>
+        
+        <form action="/action_page.php">
+            <!--non necessario LABEL, appare VALUE-->
+            <input type="button" id="_1" value="1" class="tasti">
+            <input type="button" id="_2" value="2" class="tasti">
+            <input type="button" id="_3" value="3" class="tasti">
+            <input type="button" id="_per" value="*" class="tasti"><br><br>
+            <input type="button" id="_4" value="4" class="tasti">
+            <input type="button" id="_5" value="5" class="tasti">
+            <input type="button" id="_6" value="6" class="tasti">
+            <input type="button" id="_meno" value="-" class="tasti"><br><br>
+            <input type="button" id="_7" value="7" class="tasti">
+            <input type="button" id="_8" value="8" class="tasti">
+            <input type="button" id="_9" value="9" class="tasti">
+            <input type="button" id="_piu" value="+" class="tasti"><br><br>
+			<input type="button" id="_0" value="0" class="tasti">
+            <input type="button" id="_div" value="/" class="tasti">
+			<input type="submit" id="_ugua" value="=" class="uguale"><br><br>
+            <input type="button" id="canc" value="CANC" class="uguale">
+        </form>
+        <h2>non so come ricevere i valori e calcolare il risultato serio dai</h2>
+        <script>
+            parseInt(uno);
+            parseInt(due);
+            parseInt(tre);
+            parseInt(quattro);
+            parseInt(cinque);
+            parseInt(sei);
+            parseInt(sette);
+            parseInt(otto);
+            parseInt(nove);
+            parseInt(zero);
+            /* 
+            aggiunge un puntatore da una variabile ad un ID
+            ascoltatore di eventi per click sul bottone, 
+                se lo fa stampa il contenuto del bottone nel miniDisplay
+            */ 
+            uno = document.querySelector("#_1");
+			uno.addEventListener("click",function(){
+                uno = 1;
+                document.getElementById("miniDisplay").innerHTML += uno;
+			});
+			
+			due = document.querySelector("#_2");
+			due.addEventListener("click",function(){
+                due = 2;
+                document.getElementById("miniDisplay").innerHTML += due;			
+            });
+			
+			tre = document.querySelector("#_3");
+			tre.addEventListener("click",function(){
+                tre = 3;
+                document.getElementById("miniDisplay").innerHTML += tre;			
+            });
+			
+			per = document.querySelector("#_per");
+			per.addEventListener("click",function(){
+                per = '*';
+                document.getElementById("miniDisplay").innerHTML += per;			
+            });
+			
+			quattro = document.querySelector("#_4");
+			quattro.addEventListener("click",function(){
+                quattro = 4;
+                document.getElementById("miniDisplay").innerHTML += quattro;			
+            });
+			cinque = document.querySelector("#_5");
+			cinque.addEventListener("click",function(){
+                cinque = 5;
+                document.getElementById("miniDisplay").innerHTML += cinque;			
+            });
+			
+			sei = document.querySelector("#_6");
+			sei.addEventListener("click",function(){
+                sei = 6;
+                document.getElementById("miniDisplay").innerHTML += sei;			
+            });
+			
+			meno = document.querySelector("#_meno");
+			meno.addEventListener("click",function(){
+                meno = '-';
+                document.getElementById("miniDisplay").innerHTML += meno;			
+            });
+			
+            sette = document.querySelector("#_7");
+			sette.addEventListener("click",function(){
+                sette = 7;
+                document.getElementById("miniDisplay").innerHTML += sette;			
+            });
+            
+            otto = document.querySelector("#_8");
+            otto.addEventListener("click",function(){
+                otto = 8;
+                document.getElementById("miniDisplay").innerHTML += otto;			
+            });
+            
+            nove = document.querySelector("#_9");
+			nove.addEventListener("click",function(){
+                nove = 9;
+                document.getElementById("miniDisplay").innerHTML += nove;			
+            });
+
+            piu = document.querySelector("#_piu");
+			piu.addEventListener("click",function(){
+                piu = '+';
+                document.getElementById("miniDisplay").innerHTML += piu;			
+            });
+
+            zero = document.querySelector("#_0");
+			zero.addEventListener("click",function(){
+                zero = 0;
+                document.getElementById("miniDisplay").innerHTML += zero;			
+            });
+
+            div = document.querySelector("#_div");
+			div.addEventListener("click",function(){
+                div = '/';
+                document.getElementById("miniDisplay").innerHTML += div;			
+            });
+
+			uguale = document.querySelector("#_ugua");
+			uguale.addEventListener("click",function(){
+                uguale = '=';
+                document.getElementById("miniDisplay").innerHTML += uguale;			
+            });
+			
+            canc = document.querySelector("#canc");
+            canc.addEventListener("click",function(){
+                canc = ' ';
+                document.getElementById("miniDisplay").innerHTML = canc;
+            })
+			
+        </script>
+        <button type="button" onclick="alert('Risultato ')">CLICCAMi</button>
+    </body>
+</html>
