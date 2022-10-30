@@ -2,6 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
+        <link rel="icon" href="images/SM.jpg" type="image/x-icon">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
         <title>B&B Stella Montana</title>
@@ -15,7 +16,6 @@
             }
             #hometext{
                 margin-top: 2%;
-                font-size: 1.01em;
                 text-align: justify;
             }
             #recensioni{
@@ -23,14 +23,23 @@
                 text-align: justify;
             }
             #carouselCamera{
-                text-align: left;       /*    per mettere ipotetica metratura camera...     */
+                text-align: left;
             }
+            /*    griglia per mettere ipotetica metratura camera...     */
             #grigliaRiepilogo{
                 background-color: lightgrey;
                 margin-top: 5%;
                 margin-bottom: 10%;
                 max-width: 40%;
+                border: solid 1px;
             }
+            /* per linee tra righe e colonne */
+                #righe{
+                    border-bottom: solid 1px;
+                }
+                #colonne{
+                    border-right: solid 1px;
+                }
         </style>
     </head>
     <body>
@@ -40,7 +49,7 @@
             <div class="row">
                 <nav class="navbar navbar-expand-sm navbar-dark" style="background-color: #023802;">
                     <div class="container-fluid">
-                        <a class="navbar-brand" href="#">B&B Stella Montana</a>
+                        <a class="navbar-brand">B&B Stella Montana</a>
                         <ul class="navbar-nav me-auto mb-2 mb-sm-0">
                             <li class="nav-item" id="navbarFont">
                                 <a class="nav-link active" aria-current="page" href="b&b.html">Home</a>
@@ -58,12 +67,14 @@
                                 <a class="nav-link" href="contatti.html">Contattaci</a>
                             </li>
                         </ul>
+                        <img src="images/stelline.png" width="40px" style="margin-right: 1%">
+                        <img src="images/loghino.png" width="40px">
                     </div>
                 </nav>
             </div>
             <div class="row">
                 <div class="col" id="hometext">
-                    poi metto il Carousel per far passare 5 immagini di relative camere <br>
+                    poi metto il Carousel per far passare 5 immagini di relative camere <br/>
                     non riesco a ridimensionare
                     
                     <div id="carouselCamera" class="carousel slide carousel-fade" data-bs-ride="true">
@@ -75,19 +86,19 @@
                             <button type="button" data-bs-target="#carouselCamera" data-bs-slide-to="4" aria-label="Slide 5"></button>
                         </div>
                         <div class="carousel-inner">
-                            <div class="carousel-item" data-bs-interval="5000">
+                            <div class="carousel-item" data-bs-interval="9000">
                                 <img src="images/entrata.jpg" class="d-block w-100" alt="...">
                             </div>
-                            <div class="carousel-item" data-bs-interval="5000">
+                            <div class="carousel-item" data-bs-interval="7000">
                                 <img src="images/letto.jpg" class="d-block w-100" alt="...">
                             </div>
-                            <div class="carousel-item active" data-bs-interval="5000">
+                            <div class="carousel-item active" data-bs-interval="7000">
                                 <img src="images/bagno.jpg" class="d-block w-100" alt="...">
                             </div>
-                            <div class="carousel-item" data-bs-interval="5000">
+                            <div class="carousel-item" data-bs-interval="7000">
                                 <img src="images/facciata.jpg" class="d-block w-100" alt="...">
                             </div>
-                            <div class="carousel-item" data-bs-interval="5000">
+                            <div class="carousel-item" data-bs-interval="7000">
                                 <img src="images/esterno.jpg" class="d-block w-100" alt="...">
                             </div>
                         </div>
@@ -100,26 +111,25 @@
                             <span class="visually-hidden">Next</span>
                         </button>
                     </div>
-                    <br><p> non riesco a far apparire linee nella griglia</p>
                     <div class="container" id="grigliaRiepilogo">
-                        <div class="row row-cols-auto">
-                            <div class="col-10">
+                        <div class="row" id="righe">
+                            <div class="col-10" id="colonne">
                                 metratura
                             </div>
                             <div class="col-2">
                                 60 mq.
                             </div>
                         </div>
-                        <div class="row row-cols-auto">
-                            <div class="col-10">
+                        <div class="row" id="righe">
+                            <div class="col-10" id="colonne">
                                 asciugacapelli
                             </div>
                             <div class="col-2">
                                 si
                             </div>
                         </div>
-                        <div class="row row-cols-auto">
-                            <div class="col-10">
+                        <div class="row">
+                            <div class="col-10" id="colonne">
                                 colazione inclusa
                             </div>
                             <div class="col-2">
