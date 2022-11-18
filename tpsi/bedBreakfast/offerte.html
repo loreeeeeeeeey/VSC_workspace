@@ -24,15 +24,17 @@
             }
             #carouselCamera{
                 text-align: left;
+                margin-top: 1.9%;
             }
             /*    griglia per mettere ipotetica metratura camera...     */
             #grigliaRiepilogo{
                 background-color: lightgrey;
-                margin-top: 5%;
+                margin-top: 10%;
                 margin-bottom: 10%;
-                max-width: 40%;
+                max-width: 80%;
                 border: solid 1px;
             }
+        
             /* per linee tra righe e colonne */
                 #righe{
                     border-bottom: solid 1px;
@@ -52,7 +54,7 @@
                         <a class="navbar-brand">B&B Stella Montana</a>
                         <ul class="navbar-nav me-auto mb-2 mb-sm-0">
                             <li class="nav-item" id="navbarFont">
-                                <a class="nav-link active" aria-current="page" href="b&b.html">Home</a>
+                                <a class="nav-link active" aria-current="page" href="b_b.html">Home</a>
                             </li>
                             <li class="nav-item" id="navbarFont">
                                 <a class="nav-link" href="chisiamo.html">Chi siamo</a>
@@ -67,16 +69,13 @@
                                 <a class="nav-link" href="contatti.html">Contattaci</a>
                             </li>
                         </ul>
-                        <img src="images/stelline.png" width="40px" style="margin-right: 1%">
+                        <img src="images/stelline.png" width="54" height="16" style="margin-right: 1%">
                         <img src="images/loghino.png" width="40px">
                     </div>
                 </nav>
             </div>
             <div class="row">
-                <div class="col" id="hometext">
-                    poi metto il Carousel per far passare 5 immagini di relative camere <br/>
-                    non riesco a ridimensionare
-                    
+                <div class="col-8" id="hometext">
                     <div id="carouselCamera" class="carousel slide carousel-fade" data-bs-ride="true">
                         <div class="carousel-indicators">
                             <button type="button" data-bs-target="#carouselCamera" data-bs-slide-to="0" aria-label="Slide 1" class="active" aria-current="true"></button>
@@ -111,32 +110,56 @@
                             <span class="visually-hidden">Next</span>
                         </button>
                     </div>
+                    
+                </div>
+                <div class="col-4">
                     <div class="container" id="grigliaRiepilogo">
                         <div class="row" id="righe">
-                            <div class="col-10" id="colonne">
+                            <div class="col-8" id="colonne">
                                 metratura
                             </div>
-                            <div class="col-2">
+                            <div class="col-4">
                                 60 mq.
                             </div>
                         </div>
                         <div class="row" id="righe">
-                            <div class="col-10" id="colonne">
+                            <div class="col-8" id="colonne">
                                 asciugacapelli
                             </div>
-                            <div class="col-2">
+                            <div class="col-4">
+                                si
+                            </div>
+                        </div>
+                        <div class="row" id="righe">
+                            <div class="col-8" id="colonne">
+                                colazione inclusa
+                            </div>
+                            <div class="col-4">
+                                si
+                            </div>
+                        </div>
+                        <div class="row" id="righe">
+                            <div class="col-8" id="colonne">
+                                bagno privato
+                            </div>
+                            <div class="col-4">
                                 si
                             </div>
                         </div>
                         <div class="row">
-                            <div class="col-10" id="colonne">
-                                colazione inclusa
+                            <div class="col-8" id="colonne">
+                                riservata
                             </div>
-                            <div class="col-2">
+                            <div class="col-4">
                                 si
                             </div>
                         </div>
                     </div>
+                </div>
+                <div class="fixed-bottom" style="text-align:center;">
+                    
+                        <img src="images/asiago.png" width="92" height="70">
+                    
                 </div>
             </div>
         </div>
