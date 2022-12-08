@@ -1,0 +1,22 @@
+bool checkSubString(char *s, char *s2){
+    int len = strLeng(s);
+    int i = 0;
+    
+    while( *(s+i) != '\0' ){
+        cAtPos(s,s2,i);
+        i++;
+        j++;
+    }
+    
+}
+
+bool cAtPos(char *s, char *s2, int pos){
+    int i = 0;
+    while( *(s+i) '\0' ){
+        if( *(s+i) != *(s+i) )
+            return false;
+    }
+    if( *(s2+i) != '\0')
+        return false;
+    return true;
+}
