@@ -74,6 +74,21 @@
             }
 
 
+
+
+        /*
+        //  prova in classe fatta un pochino meglio
+        
+        let x = fetch("https://catfact.ninja/fact");    
+        x.then( function (res){                         // poi,quando ricevo il dato
+            let y = res.text();                         // aspetto la risposta intera, di formato testo
+            y.then( function (txt){                     // poi, quando la ricevo, la trasformo in testo(la processo)
+                scrivi(txt.fact);                       // la scrivo a schermo
+            });
+        });
+        */
+
+
             
     
     
