@@ -1,0 +1,10 @@
+body{
+    background-color: rgb(214, 161, 81);
+}
+.navbar-brands{
+    background-color: rgb(206, 247, 206);
+    color: white;
+}
+#container{
+    text-align: center;
+}
